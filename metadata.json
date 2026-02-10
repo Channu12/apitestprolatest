@@ -1,0 +1,8 @@
+{
+  "name": "APITest Pro latest",
+  "description": "A high-performance API test automation platform for Swagger/OpenAPI specs, featuring MTC generation, automated reporting, and Postman collection export.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
